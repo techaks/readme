@@ -1,18 +1,18 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Amrendra Singh======================================================================</h1>
-<h3 align="center">A Full Stack Developer Exploring the Depths of Code and Creativity</h3>=======================================================================
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Amrendra Singh</h1>
+<h3 align="center">A MERN Stack Developer Exploring the Depths of Code and Creativity</h3>
 
 <img align="center" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rituxkumar&label=Profile%20views&color=0e75b6&style=flat" alt="rituxkumar" /> </p>
 
 # 💫 About Me:
-Hi, I am Ritu Kumar, A Full Stack Developer.   
+Hi, I am Amrendra singh , A Full Stack Developer.   
 
-- 🌱 I’m actively learning and building with **Next.js**, **TypeScript**, **Prisma**, **AWS**,*
+- 🌱 I’m actively learning and building with **Next.js**, **React js**, **Javascript**, **Express**,*
 
 - 💬 Ask me about **React**, **Node.js**, **Next.js**, **System Design**, **Database Modeling**
 
-- 📫 How to reach me: **the.ritukumar@gmail.com**
+- 📫 How to reach me: **aks22cse@gmail.com**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rituxkumar/) 
@@ -38,9 +38,9 @@ Hi, I am Ritu Kumar, A Full Stack Developer.
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rituxkumar&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rituxkumar&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rituxkumar&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=techaks&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=techaks&theme=transparent&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=techaks&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
